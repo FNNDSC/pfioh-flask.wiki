@@ -57,7 +57,6 @@ The returned JSON string from the call:
 
 ```json
 {
-    {
     "stdout": {
         "d_ret": {
             "name": "pfioh",
@@ -103,6 +102,7 @@ The returned JSON string from the call:
         "status": true
     }
 }
+
 
 ```
 _--30--_
